@@ -25,6 +25,7 @@ jobs:
         with:
           record: true
           parallel: true
-          key: ${{ secrets.SAUCEDEMOCYPRESSIONACTION }}  # <-- Nome atualizado
+          # NÃO coloque 'key' aqui - não é suportado
         env:
+          CYPRESS_RECORD_KEY: ${{ secrets.SAUCEDEMOCYPRESSIONACTION }}  # <-- Assim funciona!
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
