@@ -25,7 +25,6 @@ jobs:
         with:
           record: true
           parallel: true
-          key: ${{ secrets.CYPRESS_RECORD_KEY }}  # <-- IMPORTANTE: passar aqui
+          key: ${{ secrets.SAUCEDEMOCYPRESSIONACTION }}  # <-- Nome atualizado
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          # CYPRESS_RECORD_KEY já está sendo passada no 'with', não precisa aqui
